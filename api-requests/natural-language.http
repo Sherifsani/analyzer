@@ -1,0 +1,1 @@
+GET http://localhost:8080/strings/filter-by-natural-language?query=Find%20all%20palindromic%20strings
